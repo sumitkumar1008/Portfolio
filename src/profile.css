@@ -1,0 +1,33 @@
+.profile-page {
+  background-color: #001427; /* dark navy example */
+  min-height: 100vh;        /* full page height */
+  display: flex;
+  padding-left:50px;
+  padding-top: 50px;
+  
+}
+
+.explore-button{
+  margin-top: 30px;
+}
+
+.explore-button button {
+  width: 80%;
+  margin-left: 60px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #facc15;
+  border-radius: 8px;
+  background: transparent;
+  color: #facc15;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore-button button:hover {
+  background: #facc15;
+  color: #fff;
+}
+
+

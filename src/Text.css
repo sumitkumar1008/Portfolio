@@ -1,0 +1,31 @@
+.tag-text {
+  font-size: 1.1rem;       /* slightly smaller, subtle look */
+  font-weight: 500;        /* medium weight for balance */
+  color: #facc15;          /* refined blue shade */
+  text-align: center;      /* center tagline text */
+  margin-top: -40px;       /* closer under heading */
+  margin-bottom: 40px;     /* balanced gap before bio */
+  letter-spacing: 0.3px;   /* subtle spacing */
+  margin-left: 50px;       /* same as heading */
+  width: fit-content;      /* shrink width to text */
+}
+
+.profile-text{
+  color: #d1d5db;
+  max-width: auto;
+  font-size: 60px;
+  margin-left:50px;
+  margin-bottom:80px;
+  font-family: Acme;
+}
+.bio-text{
+  color:#d1d5db;
+  
+  max-width: auto;
+  font-size: 20px;
+  margin-left:50px;
+  line-height:1.5;
+}
+.highlight-name {
+  color: #facc15; /* example: golden yellow */
+}
