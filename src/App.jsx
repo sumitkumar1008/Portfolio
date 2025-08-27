@@ -9,15 +9,11 @@ function App() {
 
 
   return (
-    <>
-    
+    <div className="app-container">
     <Profile/> 
    <Section/>
-    
     <About/>
-    
-    
-    </>
+    </div>
 
   );
 

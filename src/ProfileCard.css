@@ -34,6 +34,8 @@
   border-radius: var(--card-radius);
   overflow: visible;     /* allow soft glow */
   perspective: 1000px;
+  max-width: fit-content;
+  max-height: fit-content;
 }
 .pc-card {
   position: relative;

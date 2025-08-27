@@ -1,13 +1,16 @@
+.about-section{
+  display: flex;
+  min-width: 100vw;
+  padding-top: 20px;
+  background: linear-gradient(180deg, #0b1c2e, #1e293b);
+}
 .footer{
 background: linear-gradient(180deg, #0b1c2e, #1e293b);
   text-align: center;
-  padding:  20px;
-  margin-top:auto;
-  height: 90px;
   font-size: 1.5rem;
   font-weight:bold;
   color: #e5e7eb;
-  
+  min-width: 100vw;
   
 }
 .footer-links {
@@ -31,3 +34,4 @@ background: linear-gradient(180deg, #0b1c2e, #1e293b);
 .social-icons a:hover {
   color: #001427; /* matches your navbar color */
 }
+

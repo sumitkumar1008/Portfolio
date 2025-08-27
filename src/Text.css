@@ -29,3 +29,26 @@
 .highlight-name {
   color: #facc15; /* example: golden yellow */
 }
+
+
+@media (max-width:768px) {
+  .tag-text {
+    font-size: 1rem;         /* slightly smaller on small screens */
+    margin-left: 20px;       /* reduce left margin */
+    margin-right: 20px;      /* add right margin for balance */
+    margin-top: -30px;       /* adjust top margin */
+    margin-bottom: 30px;     /* adjust bottom margin */
+  }
+  .profile-text{
+    font-size: 40px;
+    margin-left:20px;
+    text-align: center;
+    padding-top: 20px;
+  }
+  .bio-text{
+    font-size: 16px;
+    margin-left:20px;
+    margin-right:20px;
+    text-align: center;
+  }
+}
